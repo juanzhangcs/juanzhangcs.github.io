@@ -17,5 +17,5 @@ author_profile: true
 ## Previous Research Projects
 * 2022–2023: SmartShip: Digital Twins for Intelligent Ships and Ship Fleets
   * Funder: Center for Digitization and Technology Research of the German Armed Forces <i>[(dtec.bw)](https://dtecbw.de/home)</i>
-  * Institution: Helmut Schmidt University, Germany
+  * Institution: Helmut-Schmidt-Universität/Universität der Bundeswehr Hamburg-Helmut Schmidt University/University of the Federal Armed Forces Hamburg, Germany
   * Role: Postdoctoral Researcher
