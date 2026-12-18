@@ -6,18 +6,18 @@ author_profile: true
 ---
 ### Projects as Principal Investigator (PI)
 
-* **2027–2029 | Student-led AI Engineering Living Lab**
+* **2027–2029: Student-led AI Engineering Living Lab**
   * Funder: The Chancellor's Fund
   * Role: Principal Investigator (PI)
 
-* **2026–2027 | Beyond Automation: Smarter, Adaptive Human-Robot Teaming with Edge Intelligence for Industry 5.0**
+* **2026–2027: Beyond Automation: Smarter, Adaptive Human-Robot Teaming with Edge Intelligence for Industry 5.0**
   * Funder: The Royal Society
   * Grant Reference: RGS\R2\252225
   * Role: Principal Investigator (PI)
 
 ### Previous Research Projects
 
-* **2022–2023 | SmartShip: Digital Twins for Intelligent Ships and Ship Fleets**
+* **2022–2023: SmartShip: Digital Twins for Intelligent Ships and Ship Fleets**
   * Funder: dtec.bw
   * Institution: Helmut Schmidt University, Germany
   * Role: Postdoctoral Researcher
@@ -93,9 +93,9 @@ author_profile: true
   * Beihang University, Beijing, China. Research Assistant, Jul. 2011 -- Jul. 2013 -->
 
 
-* Software FMEA for the engine control system of a specific (XXX) aircraft
+<!-- * Software FMEA for the engine control system of a specific (XXX) aircraft
   * AVIC Aerospace Power Control System Research Institute, Wuxi, China
-  * Project Member, Jul. 2011 -- Jan. 2013 -->
+  * Project Member, Jul. 2011 -- Jan. 2013 --> -->
 
 
 
