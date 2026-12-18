@@ -10,7 +10,7 @@ author_profile: true
   * Funder: The Chancellor's Fund
   * Role: Principal Investigator (PI)
 
-* **2026–2027: Beyond Automation: Smarter, Adaptive Human-Robot Teaming with Edge Intelligence for Industry 5.0**
+* 2026–2027: Beyond Automation: Smarter, Adaptive Human-Robot Teaming with Edge Intelligence for Industry 5.0
   * Funder: The Royal Society
   * Grant Reference: RGS\R2\252225
   * Role: Principal Investigator (PI)
