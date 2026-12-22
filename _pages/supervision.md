@@ -16,23 +16,23 @@ redirect_from:
 ## M.Sc. Students
 
 * 2025, Term 3, *KF7029*, MSc Computer Science and Digital Technologies Project
-  * **Ameer Hamza** (Distinction) (W24030475), Title: Communication – Efficient Federated Learning for Dynamic Task Offloading in 6G-Oriented Multi – Server Edge Networks.
+  * **Ameer Hamza** (Distinction), Title: Communication – Efficient Federated Learning for Dynamic Task Offloading in 6G-Oriented Multi – Server Edge Networks.
   * **Vinothkumar Chithiresan**, Title: Lightweight Security Protocols for Edge-to-Cloud Communication.
   * **Mubashir Zamir** (Distinction), Title: Latency-Aware Service Placement in Vehicular Edge Networks.
   * **Manju.Padma.Sree.Medikonda**, Title: Lightweight Security Protocols for Edge-to-Cloud Communication.
-  * **Mahya.Mohebi** (W20057905), Title: Dynamic bandwidth allocation for video streaming in mobile edge networks.
-  * **Oyin-douye.Ronald.Ekpesu** (W24030393), Title: Task Offloading Optimization in Edge Computing Using Reinforcement Learning.
+  * **Mahya.Mohebi**, Title: Dynamic bandwidth allocation for video streaming in mobile edge networks.
+  * **Oyin-douye.Ronald.Ekpesu**, Title: Task Offloading Optimization in Edge Computing Using Reinforcement Learning.
 
 * 2025, Term 2, *KF7029*, MSc Computer Science and Digital Technologies Project
   * **Navami Kaithakkatte Sanil**, Title: Towards privacy-preserving with split learning for communications in autonomous vehicles.
     * Viva, 30 May 2025.
   * **Reyhan Ashley Nath NATH**, Priority-aware Offloading Strategies for Autonomous Vehicles in Edge Computing Environments.
     * Viva, 30 May 2025.
-  * **Ifeoma Vanessa Isiuwe** (w23057234), Title: Towards privacy-preserving with split learning for communications in autonomous vehicles.
+  * **Ifeoma Vanessa Isiuwe**, Title: Towards privacy-preserving with split learning for communications in autonomous vehicles.
     * Viva, 30 May 2025.
-  * **Atif HUSSAIN** (w23063664), Task-oriented dynamic computation offloading among multiple mobile users and multiple edge servers.
+  * **Atif HUSSAIN**, Task-oriented dynamic computation offloading among multiple mobile users and multiple edge servers.
     * Viva, 30 May 2025.
-  * **Yaswanth SIVAKUMAR** (w23063481), Towards Privacy-Preserving Split Learning for Communications in Autonomous Vehicles.
+  * **Yaswanth SIVAKUMAR**, Towards Privacy-Preserving Split Learning for Communications in Autonomous Vehicles.
     * Viva, 02 June 2025
 
 * 2024, Term 3, *KF7029*, MSc Computer Science and Digital Technologies Project
