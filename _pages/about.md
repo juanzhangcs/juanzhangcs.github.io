@@ -79,6 +79,6 @@ I am deeply grateful to my Ph.D. supervisors, postdoctoral advisor, co-authors, 
 
 ## Contact
 
-Autonomous Systems & Connectivity, James Watt School of Engineering<br />
-Room 388, James Watt Building (South), University of Glasgow, UK<br />
+James Watt School of Engineering<br />
+University of Glasgow, UK<br />
 Email: juan.zhang AT glasgow dot ac dot uk
