@@ -1,0 +1,77 @@
+/* ==========================================================================
+   SITE CUSTOMISATIONS
+   ========================================================================== */
+
+.page__content {
+  line-height: 1.65;
+
+  h2 {
+    margin-top: 2em;
+    padding-bottom: 0.4em;
+    font-size: $type-size-4;
+  }
+
+  a {
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+  }
+}
+
+.masthead__menu-item--lg a {
+  color: $link-color;
+}
+
+.author__urls .fa,
+.author__urls .fas,
+.author__urls .fab,
+.author__urls .ai {
+  color: $gray;
+}
+
+/* highlighted note */
+.page__content .callout {
+  padding: 0.75em 1em;
+  border-left: 3px solid $link-color;
+  background: $lighter-gray;
+}
+
+/* news entries: date column + text */
+.page__content .dated-list {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+
+  li {
+    display: flex;
+    margin-bottom: 0.6em;
+  }
+}
+
+.dated-list__date {
+  flex: 0 0 6em;
+  color: $gray;
+}
+
+/* publication entries */
+.page__content .pub-list {
+  margin: 0 0 1em;
+  padding: 0;
+  list-style: none;
+
+  li {
+    margin-bottom: 1.1em;
+    line-height: 1.5;
+  }
+
+  span {
+    display: block;
+  }
+}
+
+.pub-list__title {
+  display: block;
+  font-weight: 600;
+}

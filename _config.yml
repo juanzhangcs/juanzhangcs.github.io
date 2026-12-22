@@ -10,7 +10,7 @@ locale                   : "en-US"
 title                    : "Dr. Juan Zhang"
 title_separator          : "-"
 name                     : &name "Juan Zhang"
-description              : &description "personal description"
+description              : &description "Dr. Juan Zhang, Lecturer (Assistant Professor) at the James Watt School of Engineering, University of Glasgow. Research in mobile edge computing and AI-driven networking."
 url                      : https://juanzhangcs.github.io # the base hostname & protocol for your site e.g. "https://mmistakes.github.io"
 baseurl                  : "" # the subpath of your site, e.g. "/blog"
 repository               : "juanzhangcs/juanzhangcs.github.io"
@@ -232,15 +232,15 @@ defaults:
       author_profile: true
       share: true
       comments: true
-    # _projects and funding
-  - scope:
-      path: ""
-      type: Projects and funding
-    values:
-      layout: single
-      author_profile: true
-      share: true
-      comments: true
+  #   # _projects and funding
+  # - scope:
+  #     path: ""
+  #     type: Projects and funding
+  #   values:
+  #     layout: single
+  #     author_profile: true
+  #     share: true
+  #     comments: true
   # _portfolio
   # - scope:
   #     path: ""

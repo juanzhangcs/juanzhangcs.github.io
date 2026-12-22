@@ -12,7 +12,7 @@ redirect_from:
 ### 2026 -- 2027
 * Embedded Processors. Term 2
   * Lectures and workshops for year 2 undergraduates.
-* Final year project upervision (× 3 undergraduate students). Term 2
+* Final year project supervision (× 3 undergraduate students). Term 2
 * FYP presentations. Term 2
 
 * Wireless Sensor Networks. Term 1

@@ -1,6 +1,6 @@
 ---
 permalink: /funding/
-title: ""
+title: "Projects & Funding"
 layout: single
 author_profile: true
 ---
