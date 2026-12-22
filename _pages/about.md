@@ -40,11 +40,6 @@ I received my Ph.D. in Computer Science from the [University of Exeter](https://
 
 <ul class="pub-list">
   <li>
-    <a class="pub-list__title" href="https://doi.org/10.1109/TMC.2026.3747836">SAFL: SWIPT-Aided Federated Deep Reinforcement Learning With Layer-Wise Aggregation in 5G and Beyond</a>
-    <span>H. Huang, H. Sun, D. O. Wu, <strong>J. Zhang</strong>, G. Min</span>
-    <em>IEEE Transactions on Mobile Computing</em>, 2027
-  </li>
-  <li>
     <a class="pub-list__title" href="https://doi.org/10.1109/TNSM.2026.3708714">Multi-Objective SFC Placement With Future Demand Awareness in Dynamic Cross-Domain Networks</a>
     <span><strong>J. Zhang</strong>, Y. Ma, X. Zhang, Z. Huang, Q. Yi, N. Aslam</span>
     <em>IEEE Transactions on Network and Service Management</em>, 2026
