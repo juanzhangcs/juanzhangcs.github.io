@@ -8,11 +8,11 @@ redirect_from:
   - /about.html
 ---
 
-I am a [Lecturer (Assistant Professor)](https://www.gla.ac.uk/schools/engineering/staff/juanzhang/) in the [James Watt School of Engineering](https://www.gla.ac.uk/schools/engineering/) at the [University of Glasgow](https://www.gla.ac.uk/), UK, and a visiting researcher at the University of Göttingen, Germany. I am an IEEE Senior Member and a Fellow of the Higher Education Academy (FHEA).
+I am a [Lecturer (Assistant Professor)](https://www.gla.ac.uk/schools/engineering/staff/juanzhang/) in the [James Watt School of Engineering](https://www.gla.ac.uk/schools/engineering/) at the [University of Glasgow](https://www.gla.ac.uk/), UK &#127468;&#127463;, and a visiting researcher at the University of Göttingen, Germany &#127465;&#127466;. I am an IEEE Senior Member and a Fellow of the Higher Education Academy (FHEA).
 
 My research focuses on mobile edge computing and AI-driven networking, in particular how intelligent decision-making can support future mobile networks and connected systems. I have been awarded funding as Principal Investigator by the Royal Society and the University of Glasgow Chancellor's Fund.
 
-I received my Ph.D. in Computer Science from the [University of Exeter](https://www.exeter.ac.uk/), UK, and was subsequently a postdoctoral researcher in the Chair of High Performance Computing at [Helmut Schmidt University](https://www.hsu-hh.de/), Hamburg, Germany. I hold an M.Sc. in Control Science and Engineering and a B.Eng. in Mechanical Design, Manufacturing and Its Automation, and studied at [Beihang University](https://ev.buaa.edu.cn/), Beijing, China. This multidisciplinary training bridges engineering and computer science, and underpins both my teaching and research.
+I received my Ph.D. in Computer Science from the [University of Exeter](https://www.exeter.ac.uk/), UK &#127468;&#127463;, and was subsequently a postdoctoral researcher in the Chair of High Performance Computing at [Helmut Schmidt University](https://www.hsu-hh.de/), Hamburg, Germany &#127465;&#127466;. I hold an M.Sc. in Control Science and Engineering and a B.Eng. in Mechanical Design, Manufacturing and Its Automation, and studied at [Beihang University](https://ev.buaa.edu.cn/), Beijing, China &#127464;&#127475;. This multidisciplinary training bridges engineering and computer science, and underpins both my teaching and research.
 
 <p class="callout">I welcome enquiries from motivated prospective PhD students. See <a href="/open-positions/">Open Positions</a> for funding routes and how to apply.</p>
 
