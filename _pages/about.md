@@ -66,8 +66,6 @@ I received my Ph.D. in Computer Science from the [University of Exeter](https://
 * **Programme committees:** IEEE NextGCom 2026, IEEE COINS 2026, WWW 2026, IEEE GLOBECOM 2025 (NGNI)
 * **Journal reviewing:** ACM Computing Surveys, IEEE Transactions on Intelligent Transportation Systems, IEEE Transactions on Network and Service Management, IEEE Transactions on Network Science and Engineering, Future Generation Computer Systems, Journal of Parallel and Distributed Computing
 
-I am available to serve as an internal or external PhD viva examiner.
-
 ## Acknowledgements
 
 I am deeply grateful to my Ph.D. supervisors, postdoctoral advisor, co-authors, colleagues and collaborators, whose support and guidance have shaped both my research and who I am today. None of us walks alone: I hope to pass on the kindness I have received. If you think I could be helpful on your journey, please do not hesitate to reach out.
