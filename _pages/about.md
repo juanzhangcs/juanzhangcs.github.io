@@ -18,11 +18,9 @@ I received my Ph.D. in Computer Science from the [University of Exeter](https://
 
 ## Research Interests
 
-* Mobile edge computing
-* AI-driven networking
-* Intelligent connected systems and intelligent transportation systems
-* Game theory combined with reinforcement learning
-* Decision-making strategies in future mobile networks
+[![Connected vehicles use HD map updates, offload tasks to roadside edge servers and access services distributed across the city.]({{ '/images/research-city.webp' | relative_url }})]({{ '/images/research-city.webp' | relative_url }})
+
+I use game theory and reinforcement learning to study how mobile devices and networks make decisions. In connected transport, these decisions include when to update high-definition maps, which tasks to offload to edge servers and where to deploy services as demand changes.
 
 ## Recent News
 
@@ -57,14 +55,6 @@ I received my Ph.D. in Computer Science from the [University of Exeter](https://
 </ul>
 
 [Publications](/publications/) · [Google Scholar](https://scholar.google.com/citations?user=Unl9W2IAAAAJ&hl=en)
-
-## Professional Service and Recognition
-
-* **Grant review:** Member of the EPSRC Peer Review College (since 2025); invited grant proposal reviewer for UK Research and Innovation (UKRI) (since 2026)
-* **Memberships:** Senior Member of IEEE; Fellow of the Higher Education Academy (FHEA); Member of ACM and the IEEE Communications Society
-* **PhD examination:** Internal viva examiner and annual progress review panel member, University of Glasgow (since 2025)
-* **Programme committees:** IEEE NextGCom 2026, IEEE COINS 2026, WWW 2026, IEEE GLOBECOM 2025 (NGNI)
-* **Journal reviewing:** ACM Computing Surveys, IEEE Transactions on Intelligent Transportation Systems, IEEE Transactions on Network and Service Management, IEEE Transactions on Network Science and Engineering, Future Generation Computer Systems, Journal of Parallel and Distributed Computing
 
 ## Acknowledgements
 
