@@ -88,3 +88,9 @@
     height: auto;
   }
 }
+
+/* while the menu is open: iOS Safari only sends taps on plain text and
+   empty space to the page when the cursor is a pointer */
+.nav-open body {
+  cursor: pointer;
+}

@@ -1,4 +1,35 @@
 <script src="{{ base_path }}/assets/js/main.min.js"></script>
 
+<script>
+  /* Close the dropdown menu when the visitor taps outside it or presses Escape. */
+  (function () {
+    var button = document.querySelector('#site-nav button');
+    var menu = document.querySelector('#site-nav .hidden-links');
+    if (!button || !menu) { return; }
+
+    function isOpen() { return !menu.classList.contains('hidden'); }
+    function syncPage() { document.documentElement.classList.toggle('nav-open', isOpen()); }
+    function closeMenu() {
+      menu.classList.add('hidden');
+      button.classList.remove('close');
+      syncPage();
+    }
+
+    button.addEventListener('click', syncPage);
+
+    document.addEventListener('click', function (event) {
+      if (!isOpen() || button.contains(event.target) || menu.contains(event.target)) { return; }
+      /* The first tap only closes the menu, so a link underneath is not opened by accident. */
+      event.preventDefault();
+      event.stopPropagation();
+      closeMenu();
+    }, true);
+
+    document.addEventListener('keydown', function (event) {
+      if (event.key === 'Escape' && isOpen()) { closeMenu(); }
+    });
+  })();
+</script>
+
 {% include analytics.html %}
 {% include /comments-providers/scripts.html %}
