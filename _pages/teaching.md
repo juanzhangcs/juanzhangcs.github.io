@@ -46,7 +46,7 @@ Department of Computer and Information Sciences
 
 * **MSc Computer Science & Digital Technologies Project** (KF7029): research project supervision, master's students
 * **Computer Networks and Cyber Security** (KF7031): lectures and workshops, master's students
-* **Computer Networks, Security and Operating Systems** (KV5002): lectures and workshops, master's students
+* **Computer Networks, Security and Operating Systems** (KV5002): lectures and workshops, year 2 undergraduates
 * **Computer Networks and Cyber Security** (KF6004): lectures and workshops, year 3 undergraduates
 
 ## University of Exeter
