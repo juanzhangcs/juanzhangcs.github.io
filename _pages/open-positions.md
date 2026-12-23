@@ -10,7 +10,7 @@ redirect_from:
 
 {% include base_path %}
 
-<p class="callout">I am always looking for highly motivated PhD students. If you are interested in my research and would like to work with me, please email me your CV and complete this <a href="https://forms.gle/B3hNMEpBypouiQ5D9">expression of interest form</a>.</p>
+<p class="callout">I am always looking for highly motivated PhD students. If you are interested in my research and would like to work with me, please email me your CV and complete this <a href="https://forms.gle/B3hNMEpBypouiQ5D9">expression of interest form</a>. The form requires a Google sign-in; if you cannot open it, please email me directly at <a href="mailto:juan.zhang@glasgow.ac.uk">juan.zhang@glasgow.ac.uk</a>.</p>
 
 ## PhD Funding
 Funded PhD opportunities are available through university and external scholarship schemes (e.g., EPSRC). Please check the relevant calls for details.

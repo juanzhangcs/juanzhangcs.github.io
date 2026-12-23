@@ -151,6 +151,15 @@ exclude:
   - package.json
   - tmp
   - vendor
+  # old or template content, kept but not published
+  - "_pages/teaching(back-up-not-in-use)*"
+  - markdown_generator
+  - talkmap
+  - talkmap.ipynb
+  - talkmap.py
+  - files/paper1.pdf
+  - files/paper2.pdf
+  - files/paper3.pdf
 keep_files:
   - .git
   - .svn
@@ -181,13 +190,13 @@ kramdown:
 # Collections
 collections:
   teaching:
-    output: true
+    output: false # old course pages, kept but not published
     permalink: /:collection/:path/
   publications:
     output: true
     permalink: /:collection/:path/
   portfolio:
-   output: true
+   output: false # kept but not published
    permalink: /:collection/:path/
   talks:
     output: true

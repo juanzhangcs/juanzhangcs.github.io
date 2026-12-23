@@ -1,6 +1,7 @@
 ---
 permalink: /
 title: "About"
+seo_title: "Dr. Juan Zhang &#124; University of Glasgow" # &#124; is the | character
 excerpt: "Dr. Juan Zhang is a Lecturer (Assistant Professor) in the James Watt School of Engineering, University of Glasgow, working on mobile edge computing and AI-driven networking."
 author_profile: true
 redirect_from: 
