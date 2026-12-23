@@ -18,17 +18,12 @@ I received my Ph.D. in Computer Science from the [University of Exeter](https://
 
 ## Research Interests
 
-### Edge intelligence and connected autonomous systems
+I use game theory and reinforcement learning to study how mobile devices and networks make decisions. In connected transport, these decisions include when to update high-definition maps, which tasks to offload to edge servers and where to deploy services as demand changes.
 
-[![A satellite and aircraft connect to ground stations and roadside edge servers that support autonomous vehicles.]({{ '/images/research-sagin.webp' | relative_url }})]({{ '/images/research-sagin.webp' | relative_url }})
+<a class="research-figure" href="{{ '/images/research-overview.webp' | relative_url }}"><img src="{{ '/images/research-overview.webp' | relative_url }}" width="1672" height="941" alt="AI-driven networking with game theory and reinforcement learning: connected vehicles receive HD map updates, offload tasks to a mobile edge server, and use services placed across a network of servers."></a>
 
-I study how mobile edge computing brings intelligence closer to connected autonomous systems. In intelligent transportation, I explore how non-terrestrial networks (NTN) and space–air–ground integrated networks (SAGIN) can keep vehicles connected as they move.
-
-### Distributed intelligence and sustainable networks
-
-[![Edge nodes share model updates through federated learning. A digital twin mirrors the network and guides resource allocation.]({{ '/images/research-twins.webp' | relative_url }})]({{ '/images/research-twins.webp' | relative_url }})
-
-I study how distributed agents learn together through federated learning and coordinate decisions through multi-agent reinforcement learning. I also explore how digital twins can help networks orchestrate services autonomously and optimise resource use while reducing energy consumption.
+* **Edge intelligence and connected autonomous systems:** I study how mobile edge computing brings intelligence closer to connected autonomous systems. In intelligent transportation, I explore how non-terrestrial networks (NTN) and space–air–ground integrated networks (SAGIN) can keep vehicles connected as they move.
+* **Distributed intelligence and sustainable networks:** I study how distributed agents learn together through federated learning and coordinate decisions through multi-agent reinforcement learning. I also explore how digital twins can help networks orchestrate services autonomously and optimise resource use while reducing energy consumption.
 
 ## Recent News
 

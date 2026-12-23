@@ -75,3 +75,16 @@
   display: block;
   font-weight: 600;
 }
+
+/* research overview figure */
+.page__content .research-figure {
+  display: block;
+  max-width: 600px;
+  margin: 0 auto 1.3em;
+
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+}

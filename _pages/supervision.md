@@ -6,81 +6,50 @@ redirect_from:
   - /md/
   - /supervision.html
 ---
-## Ph.D Student
+## PhD Students
 
-* 2023 - 2025, Jeffrey Redondo Sarmiento, Co-supervised with [Prof. Nauman Aslam](https://www.northumbria.ac.uk/about-us/our-staff/a/nauman-aslam/).
-  * Topic: QoS enhancement for the dissemination of low-latency collaborative autonomous driving data in a multi-service environment.
-  * Viva, 30 May 2025.
-  <!--Communication Offloading for Automates Vehicle-Assisted Mobile Edge Computing.-->
+* **Jeffrey Redondo Sarmiento** (2023–2025), co-supervised with [Prof. Nauman Aslam](https://www.northumbria.ac.uk/about-us/our-staff/a/nauman-aslam/)
+  * Topic: QoS enhancement for the dissemination of low-latency collaborative autonomous driving data in a multi-service environment
+  * Viva: 30 May 2025
 
-## M.Sc. Students
+## MSc Students
 
-* 2025, Term 3, *KF7029*, MSc Computer Science and Digital Technologies Project
-  * **Ameer Hamza** (Distinction), Title: Communication – Efficient Federated Learning for Dynamic Task Offloading in 6G-Oriented Multi – Server Edge Networks.
-  * **Vinothkumar Chithiresan**, Title: Lightweight Security Protocols for Edge-to-Cloud Communication.
-  * **Mubashir Zamir** (Distinction), Title: Latency-Aware Service Placement in Vehicular Edge Networks.
-  * **Manju.Padma.Sree.Medikonda**, Title: Lightweight Security Protocols for Edge-to-Cloud Communication.
-  * **Mahya.Mohebi**, Title: Dynamic bandwidth allocation for video streaming in mobile edge networks.
-  * **Oyin-douye.Ronald.Ekpesu**, Title: Task Offloading Optimization in Edge Computing Using Reinforcement Learning.
+### 2025
 
-* 2025, Term 2, *KF7029*, MSc Computer Science and Digital Technologies Project
-  * **Navami Kaithakkatte Sanil**, Title: Towards privacy-preserving with split learning for communications in autonomous vehicles.
-    * Viva, 30 May 2025.
-  * **Reyhan Ashley Nath NATH**, Priority-aware Offloading Strategies for Autonomous Vehicles in Edge Computing Environments.
-    * Viva, 30 May 2025.
-  * **Ifeoma Vanessa Isiuwe**, Title: Towards privacy-preserving with split learning for communications in autonomous vehicles.
-    * Viva, 30 May 2025.
-  * **Atif HUSSAIN**, Task-oriented dynamic computation offloading among multiple mobile users and multiple edge servers.
-    * Viva, 30 May 2025.
-  * **Yaswanth SIVAKUMAR**, Towards Privacy-Preserving Split Learning for Communications in Autonomous Vehicles.
-    * Viva, 02 June 2025
+* **Ameer Hamza**: Communication-Efficient Federated Learning for Dynamic Task Offloading in 6G-Oriented Multi-Server Edge Networks
+* **Vinothkumar Chithiresan**: Lightweight Security Protocols for Edge-to-Cloud Communication
+* **Mubashir Zamir**: Latency-Aware Service Placement in Vehicular Edge Networks
+* **Manju Padma Sree Medikonda**: Lightweight Security Protocols for Edge-to-Cloud Communication
+* **Mahya Mohebi**: Dynamic Bandwidth Allocation for Video Streaming in Mobile Edge Networks
+* **Oyin-douye Ronald Ekpesu**: Task Offloading Optimization in Edge Computing Using Reinforcement Learning
+* **Navami Kaithakkatte Sanil**: Towards Privacy-Preserving with Split Learning for Communications in Autonomous Vehicles
+* **Reyhan Ashley Nath**: Priority-Aware Offloading Strategies for Autonomous Vehicles in Edge Computing Environments
+* **Ifeoma Vanessa Isiuwe**: Towards Privacy-Preserving with Split Learning for Communications in Autonomous Vehicles
+* **Atif Hussain**: Task-Oriented Dynamic Computation Offloading Among Multiple Mobile Users and Multiple Edge Servers
+* **Yaswanth Sivakumar**: Towards Privacy-Preserving Split Learning for Communications in Autonomous Vehicles
 
-* 2024, Term 3, *KF7029*, MSc Computer Science and Digital Technologies Project
-  * **Sai Dheeraj Nookala**, Title: Balancing latency and energy consumption in edge computing for autonomous vehicles.
-    * Viva, September 2024
+### 2024
 
-* 2023/2024, *PE7046*, Research Project
-  * **Mohsen Mohammadghorbani**, Title: Exploring reinforcement Learning techniques in Java Gaming: Designing AI-Driven Game Agents for Simulating Human Behaviour.
-    * Viva, July, 2024
+* **Sai Dheeraj Nookala**: Balancing Latency and Energy Consumption in Edge Computing for Autonomous Vehicles
+* **Mohsen Mohammadghorbani**: Exploring Reinforcement Learning Techniques in Java Gaming: Designing AI-Driven Game Agents for Simulating Human Behaviour
+* **Holly Tippins**: An Experiment into Human Ability to Detect Fake Images That Considers: Does Adding Contextual Information to an Image Make It More or Less Likely to Be Identified as a Fake
 
-  * **Holly Tippins**, Title: An experiment into human ability to detect fake images that considers: Does adding contextual information to an image make it more or less likely to be identified as a fake.
-    * Viva, July, 2024
+## BSc Students
 
-## B.Sc. Students
+### 2024/2025
 
-* 2024/2025, SEM2, *KV5037*, Computing Consultancy Project.
-  * 7 members/group $\times$ 3.
+* **Floyd Wakefield-Wallis**: Using Blockchain Technologies to Improve the Security of Multi-Factor Authentication
+* **Zayn Azam**: Evaluating the Impact of Feature Selection on Machine Learning Algorithms Using Performance Metrics
+* **Josh Brown**: An Integrated IoT-Based Smart Retail Management System
+* **Evan Hamilton**: Enhanced Mobile Gaming Experience Using Edge Computing
+* **Adam Byers**: Decentralized Two-Factor Authentication Using Ethereum Smart Contracts
+* **James Price**: Can a Solo Game Developer Reach AAA Quality?
+* Computing Consultancy Project: three groups of seven students
 
-* 2024/2025, SEM1, *KV6013*, Individual Computing Project
-  * **Floyd WAKEFIELD-WALLIS**, Title: Using Blockchain Technologies to Improve the Security of
-Multi-Factor Authentication.
-   * Viva, 21 May, 2025.
+### 2023/2024
 
-  * **Zayn AZAM**, Title: Evaluating the impact of feature selection on machine learning algorithms using performance metrics.
-    * Viva, 2 June, 2025.
-
-  * **Josh BROWN**, Title: An Integrated IoT-based Smart Retail Management System.
-    * Viva, 27 May, 2025 .
-
-  * **Evan HAMILTON**, Title: Enhanced Mobile Gaming Experience using Edge Computing.
-
-  * **Adam BYERS**, Title: Decentralized Two-Factor Authentication Using Ethereum Smart Contracts.
-    * Viva, 3 June, 2025.
-
-  * **James PRICE**, Title: Can A Solo Game Developer Reach AAA Quality?
-    * Viva, 2 June, 2025 (Distinction)
-
-
-* 2023/2024, *KV6003*, Individual Computing Project
-  * **Saboor Khan**, Title: Using AI to catch counterfeiting.
-    * Viva, 20 May, 2024.
-  
-  * **Harry Hughes**, Title: User-based Continuous Authentication.
-    * Viva, May, 2024.
-
-
-
-
+* **Saboor Khan**: Using AI to Catch Counterfeiting
+* **Harry Hughes**: User-Based Continuous Authentication
 
 <!-- * SmartShip: Digital Twins for Intelligent Ships and Ship Fleets
   * High Performance Computing at HSU/UniBwH, Hamburg, Germany. Sep. 2022 -- Nov. 2023

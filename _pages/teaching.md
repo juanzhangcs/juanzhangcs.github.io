@@ -9,120 +9,75 @@ redirect_from:
 
 {% include base_path %}
 
-### 2026 -- 2027
-* Embedded Processors. Term 2
-  * Lectures and workshops for year 2 undergraduates.
-* Final year project supervision (× 3 undergraduate students). Term 2
-* FYP presentations. Term 2
+## University of Glasgow
 
-* Wireless Sensor Networks. Term 1
-  * Lectures and workshops for year 4 undergraduates.
-* Digital Circuit Design. Term 1
-  * Lectures and workshops for year 3 undergraduates.
+James Watt School of Engineering
 
-### 2025 -- 2026
-* Final year project. Term 2
+### 2026–2027
 
-* Electronic Devices. Term 1
-    * Lectures and workshops for year 3 undergraduates. 
-* Digital Circuit Design. Term 1
-    * Lectures and workshops for year 3 undergraduates.
+* **Embedded Processors** (Term 2): lectures and workshops, year 2 undergraduates
+* **Final Year Project** (Term 2): supervision of 3 undergraduate students, and project presentations
+* **Wireless Sensor Networks** (Term 1): lectures and workshops, year 4 undergraduates
+* **Digital Circuit Design** (Term 1): lectures and workshops, year 3 undergraduates
+
+### 2025–2026
+
+* **Final Year Project** (Term 2)
+* **Electronic Devices** (Term 1): lectures and workshops, year 3 undergraduates
+* **Digital Circuit Design** (Term 1): lectures and workshops, year 3 undergraduates
+
+## Northumbria University
+
+Department of Computer and Information Sciences
 
 ### Spring 2025
-* KF7031: Wireless Networks and Security.
-    * Lectures and workshops for 86 master students,
-    * Department of Computer and Information Sciences, Northumbria University
 
-* KV5037: Computing Consultancy Project.
-    * Project supervision for year 2 undergraduates (7 students ×3 groups),
-    * Department of Computer and Information Sciences, Northumbria University
-
-* KF7029: MSc Computer Science & Digital Technologies Project.
-    * Project supervision (× 6 master students),
-    * Department of Computer and Information Sciences, Northumbria University
+* **Wireless Networks and Security** (KF7031): lectures and workshops, 86 master's students
+* **Computing Consultancy Project** (KV5037): project supervision, year 2 undergraduates (3 groups of 7 students)
+* **MSc Computer Science & Digital Technologies Project** (KF7029): project supervision, 6 master's students
 
 ### Autumn 2024
-* KF7023: Computer Networks & Operating Systems
-    * Module teaching for master students.
-    * Department of Computer and Information Sciences, Northumbria University.
-  
-* KV6017: Enterprise Networks and Security
-    * Module teaching for year 3 undergraduate students.
-    * Department of Computer and Information Sciences, Northumbria University. 
 
-* KV6013: B.Sc Computing Project.
-    * Project supervision for year 3 undergraduates (× 6 students),
-    * Department of Computer and Information Sciences, Northumbria University.
+* **Computer Networks & Operating Systems** (KF7023): module teaching, master's students
+* **Enterprise Networks and Security** (KV6017): module teaching, year 3 undergraduates
+* **BSc Computing Project** (KV6013): project supervision, 6 year 3 undergraduates
 
 ### Spring 2024
-* KF7029: MSc Computer Science & Digital Technologies Project
-  * Supervise master students on their research project.
-  * Department of Computer and Information Sciences, Northumbria University. 
 
-* KF7031: Computer Networks and Cyber Security
-  * Lectures and workshops for master students (Level 7).
-  * Department of Computer and Information Sciences, Northumbria University. 
+* **MSc Computer Science & Digital Technologies Project** (KF7029): research project supervision, master's students
+* **Computer Networks and Cyber Security** (KF7031): lectures and workshops, master's students
+* **Computer Networks, Security and Operating Systems** (KV5002): lectures and workshops, master's students
+* **Computer Networks and Cyber Security** (KF6004): lectures and workshops, year 3 undergraduates
 
-* KV5002: Computer Networks, Security and Operating Systems
-  * Lectures and workshops for master students.
-  * Department of Computer and Information Sciences, Northumbria University. 
+## University of Exeter
 
-* KF6004: Computer Networks and Cyber Security
-  * Lectures and workshops for year 3 undergraduate students (Level 6).
-  * Department of Computer and Information Sciences, Northumbria University. 
+Department of Computer Science
 
-### Autumn 2021
-* ECM2414: Software Development
-  * 140hrs workshop for year 2 students.
-  * Department of Computer Science, University of Exeter. 
+### 2021
 
-### Summer 2021
-* ECMM445: Learning from Data
-  * 60hrs workshop for master students.
-  * Department of Computer Science, University of Exeter. 
+* **Software Development** (ECM2414, Autumn): 140 hours of workshops, year 2 undergraduates
+* **Learning from Data** (ECMM445, Summer): 60 hours of workshops, master's students
+* **Enterprise Computing** (ECM3408, Spring): 60 hours of workshops, year 2 undergraduates
+* **Literature Review and Project Specification** (ECM3401, Spring): 30 hours of workshops, year 3 undergraduates
 
-### Spring 2021
-* ECM3408: Enterprise Computing
-  * 60hrs workshop for year 2 students.
-  * Department of Computer Science, University of Exeter. 
+### 2020
 
-* ECM3401: Literature Review and Project Specification
-  * 30hrs workshop for year 3 students.
-  * Department of Computer Science, University of Exeter. 
+* **Software Development** (ECM2414, Autumn): 140 hours of workshops, year 2 undergraduates
+* **Learning from Data** (ECM3420, ECMM457 and ECMM445, Autumn): 60 hours of workshops, year 3 undergraduates and master's students
 
-### Autumn 2020
-* ECM2414: Software Development
-  * 140hrs workshop for year 2 students.
-  * Department of Computer Science, University of Exeter. 
+### 2019
 
-* ECM3420, ECMM457 & ECMM445: Learning from Data
-  * 60hrs workshop for year 3 undergraduates and master students.
-  * Department of Computer Science, University of Exeter. 
+* **Software Development** (ECM2414, Autumn): 140 hours of workshops, year 2 undergraduates
+* **Learning from Data** (ECM3420 and ECMM445, Autumn): 60 hours of workshops, year 3 undergraduates
+* **Artificial Intelligence and Applications** (ECM2423, Spring): 60 hours of workshops, year 2 undergraduates
 
+### 2018
 
-### Autumn 2019
-* ECM2414: Software Development
-  * 140hrs workshop for year 2 students.
-  * Department of Computer Science, University of Exeter.
+* **Algorithms that Changed the World** (ECM3428, Autumn): 60 hours of workshops, year 3 undergraduates
+* **Outside the Box: Computer Science Research and Applications** (ECM2427, Spring): 90 hours of workshops, year 2 undergraduates
 
-* ECM3420 & ECMM445: Learning from Data
-  * 60hrs workshop for year 3 students.
-  * Department of Computer Science, University of Exeter.
+## Beihang University
 
-### Spring 2019
-* ECM2423: Artificial Intelligence and Applications
-  * 60hrs workshop for year 2 undergraduate students.
-  * Department of Computer Science, University of Exeter.
+School of Reliability and Systems Engineering
 
-### Autumn 2018
-* ECM3428: Algorithms that Changed the World
-  * 60hrs workshop for year 3 students.
-  * Department of Computer Science, University of Exeter.
-
-### Spring 2018
-* ECM2427: Outside The Box: Computer Science Research and Applications
-  * 90hrs workshop for year 2 students.
-  * Department of Computer Science, University of Exeter. 
-
-* Formal Methods
-  * Workshop, Beihang University, School of Reliability and Systems Engineering, 2011
+* **Formal Methods** (2011): workshop
