@@ -22,8 +22,8 @@ I use game theory and reinforcement learning to study how mobile devices and net
 
 <a class="research-figure" href="{{ '/images/research-overview.webp' | relative_url }}"><img src="{{ '/images/research-overview.webp' | relative_url }}" width="1672" height="941" alt="AI-driven networking with game theory and reinforcement learning: connected vehicles receive HD map updates, offload tasks to a mobile edge server, and use services placed across a network of servers."></a>
 
-* **Edge intelligence and connected autonomous systems:** I study how mobile edge computing brings intelligence closer to connected autonomous systems. In intelligent transportation, I explore how non-terrestrial networks (NTN) and space–air–ground integrated networks (SAGIN) can keep vehicles connected as they move.
-* **Distributed intelligence and sustainable networks:** I study how distributed agents learn together through federated learning and coordinate decisions through multi-agent reinforcement learning. I also explore how digital twins can help networks orchestrate services autonomously and optimise resource use while reducing energy consumption.
+* **Edge intelligence and connected autonomous systems:** I study how mobile edge computing brings intelligence closer to connected autonomous systems. I am extending this work to non-terrestrial networks (NTN) and space–air–ground integrated networks (SAGIN), which can keep vehicles connected as they move.
+* **Distributed intelligence and sustainable networks:** I study how distributed agents coordinate decisions through multi-agent reinforcement learning. I am extending this work to federated learning, so that agents can learn together, and to digital twins, which can help networks orchestrate services autonomously and optimise resource use while reducing energy consumption.
 
 ## Recent News
 
