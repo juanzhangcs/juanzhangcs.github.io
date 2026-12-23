@@ -9,3 +9,5 @@ author_profile: true
 * **PhD examination:** Internal viva examiner and annual progress review panel member, University of Glasgow (since 2025)
 * **Programme committees:** IEEE NextGCom 2026, IEEE COINS 2026, WWW 2026, IEEE GLOBECOM 2025 (NGNI)
 * **Journal reviewing:** ACM Computing Surveys, IEEE Transactions on Intelligent Transportation Systems, IEEE Transactions on Network and Service Management, IEEE Transactions on Network Science and Engineering, Future Generation Computer Systems, Journal of Parallel and Distributed Computing
+
+I am available to serve as an internal or external PhD viva examiner.
