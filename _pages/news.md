@@ -9,7 +9,7 @@ redirect_from:
 ## 2026
 <!--* (09/2025) Starting a new post at James Watt School of Engineering, University of Glasgow.-->
 
-* (12/2026) A co-authored work titled "HiRL: Hierarchical Reinforcement Learning for Coordinated Resource Management in Heterogeneous Edge Computing" has been accepted by **IEEE Transactions on Computers**.
+* (12/2026) A co-authored work titled "HiRL: Hierarchical Reinforcement Learning for Coordinated Resource Management in Heterogeneous Edge Computing" has been accepted by **IEEE Transactions on Computers**. Congratulations to all the co-authors!
 * (10/2026) A co-authored work titled "SAFL: SWIPT-Aided Federated Deep Reinforcement Learning with Layer-Wise Aggregation in 5G and Beyond" [[DOI: 10.1109/TMC.2026.3747836](https://ieeexplore.ieee.org/abstract/document/11755386)] has been accepted by **IEEE Transactions on Mobile Computing**.
 * (10/2026) I am pleased to share that my project proposal has been approved for full funding through the University of Glasgow **Chancellor’s Fund**. I will lead the project as PI.
 * (09/2026) Served as the internal examiner for two PhD vivas. 
