@@ -58,7 +58,7 @@ I use game theory and reinforcement learning to study how mobile devices and net
   </li>
 </ul>
 
-[Publications](/publications/){:target="_blank" rel="noopener"} · [Google Scholar](https://scholar.google.com/citations?user=Unl9W2IAAAAJ&hl=en)
+[Publications](/publications/){:target="_blank" rel="noopener"} · [Google Scholar](https://scholar.google.com/citations?user=Unl9W2IAAAAJ&hl=en){:target="_blank" rel="noopener"}
 
 ## Acknowledgements
 
