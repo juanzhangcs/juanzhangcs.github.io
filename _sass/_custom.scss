@@ -31,11 +31,11 @@ $masthead-background: #2f6699;
   border-bottom: 0;
   background: $masthead-background;
 
-  /* about 72px tall on wide screens; narrow screens are already that height */
+  /* 76px tall from $medium up; phones keep the default 72px */
   &__inner-wrap {
     @include breakpoint($medium) {
-      padding-top: 0.75em;
-      padding-bottom: 0.75em;
+      padding-top: 15.5px;
+      padding-bottom: 15.5px;
     }
   }
 
