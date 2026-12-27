@@ -25,9 +25,11 @@
 }
 
 /* coloured top navigation bar */
+$masthead-background: #3a78b0;
+
 .masthead {
   border-bottom: 0;
-  background: $link-color;
+  background: $masthead-background;
 
   .greedy-nav {
     background: transparent;
@@ -58,7 +60,7 @@
 
     &:hover {
       color: #fff;
-      background: $link-color;
+      background: $masthead-background;
     }
   }
 }
