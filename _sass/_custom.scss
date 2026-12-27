@@ -31,6 +31,14 @@ $masthead-background: #2f6699;
   border-bottom: 0;
   background: $masthead-background;
 
+  /* about 72px tall on wide screens; narrow screens are already that height */
+  &__inner-wrap {
+    @include breakpoint($medium) {
+      padding-top: 0.75em;
+      padding-bottom: 0.75em;
+    }
+  }
+
   .greedy-nav {
     background: transparent;
 
