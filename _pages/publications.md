@@ -5,7 +5,7 @@ permalink: /publications/
 author_profile: true
 ---
 
-Selected journal and conference papers. For a full list, see [Google Scholar](https://scholar.google.com/citations?user=Unl9W2IAAAAJ&hl=en).
+Selected journal and conference papers. For a full list, see [Google Scholar](https://scholar.google.com/citations?user=Unl9W2IAAAAJ&hl=en){:target="_blank" rel="noopener"}.
 
 {% comment %} Lists every file in _publications with "selected: true", newest first, grouped by year. {% endcomment %}
 {% assign papers = site.publications | where: "selected", true | sort: "date" | reverse %}
