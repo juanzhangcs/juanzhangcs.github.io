@@ -36,7 +36,7 @@ I use game theory and reinforcement learning to study how mobile devices and net
   <li><span class="dated-list__date">Dec 2025</span><span>Grant awarded by the <strong>Royal Society</strong> (as PI).</span></li>
 </ul>
 
-[All news](/news/)
+[All news](/news/){:target="_blank" rel="noopener"}
 
 ## Selected Publications
 
@@ -58,7 +58,7 @@ I use game theory and reinforcement learning to study how mobile devices and net
   </li>
 </ul>
 
-[Publications](/publications/) · [Google Scholar](https://scholar.google.com/citations?user=Unl9W2IAAAAJ&hl=en)
+[Publications](/publications/){:target="_blank" rel="noopener"} · [Google Scholar](https://scholar.google.com/citations?user=Unl9W2IAAAAJ&hl=en)
 
 ## Acknowledgements
 
